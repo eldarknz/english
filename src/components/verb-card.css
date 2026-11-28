@@ -1,0 +1,11 @@
+.flip{perspective:900px;cursor:pointer;outline-offset:3px}
+.flip-inner{display:grid;position:relative;transform-style:preserve-3d;transition:transform .45s}
+.flip.is-flipped .flip-inner{transform:rotateY(180deg)}
+.flip-face{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flip-back.word{transform:rotateY(180deg);display:block}
+.flip-back p{margin:0 0 6px;color:#405752}
+.flip-back p:last-child{margin-bottom:0}
+.form-label{display:inline-block;min-width:2.2em;margin-right:.5em;font-size:.78rem;font-weight:700;color:#557b71;letter-spacing:.04em}
+.flip-back b{color:#163b3b}
+.flip:hover .flip-face{box-shadow:0 6px 18px #163b3b14}
+@media(prefers-reduced-motion:reduce){.flip-inner{transition:none}}
