@@ -4,7 +4,7 @@ title: Used to, be used to, get used to
 level: B1
 category: grammar
 tags: [grammar, past, habits]
-description: Прошлые привычки и состояния, привычность и привыкание: формы, времена, отрицания и вопросы с примерами.
+description: Прошлые привычки и состояния, привычность и привыкание — формы, времена, отрицания и вопросы с примерами.
 ---
 # Used to, be used to, get used to
 
